@@ -11,6 +11,7 @@ include_directories(extern/include)
 
 find_package(OpenGL REQUIRED)
 find_package(glfw3 3.3 CONFIG REQUIRED)
+target_link_libraries(gradient_descent PRIVATE glfw OpenGL::GL)
 
 add_executable(gradient_descent
     src/main.cpp
