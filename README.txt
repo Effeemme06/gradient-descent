@@ -8,7 +8,7 @@ Istruzioni:
 
 
 Contributi:
- - Favaro Marco (Mat. 2175589): main.cpp, Plotter.cpp, Plotter.h
+ - Favaro Marco (Mat. 2175589): Plotter.cpp, Plotter.h
  - 
 
 
