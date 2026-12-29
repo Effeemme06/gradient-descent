@@ -19,7 +19,7 @@ class Plotter {
 
         Plotter() = delete;
 
-        static bool show(const Function& f, const Domain2D& domain,const std::vector<Point3D>& trajectory);
+        static bool show(Function& f, const Domain2D& domain,const std::vector<Point3D>& trajectory);
 
 };
 
