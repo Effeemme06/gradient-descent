@@ -31,10 +31,10 @@ class Function
     const std::string& getExpressionString() const;
 
     //valutazione della funzione f(x,y)
-    double evaluate(double x, double y) const;
+    double evaluate(double x, double y);
 
     //approssimano le derivate parziali tramite rapporto incrementale centrato (COSTANTE_H)
-    double derivativeX (double x, double y) const;
-    double derivativeY(double x, double y) const;
+    double derivativeX (double x, double y);
+    double derivativeY(double x, double y);
 };
 #endif
