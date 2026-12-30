@@ -8,7 +8,6 @@ Function::Function() : m_x(0.0), m_y(0.0), m_expressionStr(""), m_valid(false)
   m_symbols.add_variable("x", m_x);
   m_symbols.add_variable("y", m_y);
   m_symbols.add_constants();
-  m_expression.register_symbol_table(m_symbols);
 }
 
 //compila l'espressione di testo in m_expression e in caso di errore salva messaggio del parser in errorMsg e lascia la funzione marcata come non valida
@@ -16,6 +15,9 @@ bool Function::compile(const std::string& exprStr, std::string& errorMsg)
 {
   m_valid = false;
   errorMsg.clear();
+
+  //dopo un errore si perde la symbol_table quindi va registrata a ogni compilazione
+  m_expression.register_symbol_table(m_symbols); 
 
   if (!m_parser.compile(exprStr,m_expression))
   {
